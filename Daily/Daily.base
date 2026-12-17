@@ -1,0 +1,81 @@
+filters:
+  and:
+    - file.inFolder("Daily")
+    - 'type == "daily"'
+properties:
+  note.day_type:
+    displayName: Day
+  note.first_alarm:
+    displayName: First alarm
+  note.sleep:
+    displayName: Sleep
+  note.energy:
+    displayName: Energy
+  note.mood:
+    displayName: Mood
+  note.workout:
+    displayName: Workout
+  note.commitment:
+    displayName: Commitment
+  note.rules_followed:
+    displayName: Rules
+  note.comfort_zone:
+    displayName: Comfort zone
+views:
+  - type: table
+    name: Last 7 days
+    limit: 7
+    sort:
+      - property: date
+        direction: DESC
+    order:
+      - file.name
+      - day_type
+      - sleep
+      - first_alarm
+      - workout
+      - energy
+      - mood
+      - commitment
+      - rules_followed
+    summaries:
+      sleep: Average
+      energy: Average
+      mood: Average
+      workout: Checked
+      first_alarm: Checked
+  - type: table
+    name: All days
+    sort:
+      - property: date
+        direction: DESC
+    order:
+      - file.name
+      - day_type
+      - sleep
+      - first_alarm
+      - workout
+      - workout_type
+      - energy
+      - mood
+      - commitment
+      - rules_followed
+      - comfort_zone
+    summaries:
+      sleep: Average
+      mood: Average
+      workout: Checked
+  - type: table
+    name: Office vs remote
+    groupBy:
+      property: day_type
+      direction: ASC
+    order:
+      - file.name
+      - sleep
+      - energy
+      - mood
+      - commitment
+    summaries:
+      sleep: Average
+      mood: Average

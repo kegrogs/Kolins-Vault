@@ -1,0 +1,133 @@
+filters:
+  and:
+    - file.inFolder("Trading/Journal/Entries")
+properties:
+  note.trade_type:
+    displayName: Type
+  note.result:
+    displayName: Result
+  note.session:
+    displayName: Session
+  note.profile:
+    displayName: Profile
+  note.level_taken:
+    displayName: Level Taken
+  note.htf_pda:
+    displayName: HTF PDA
+  note.target:
+    displayName: Target
+  note.be_level:
+    displayName: BE Level
+  note.mood_before:
+    displayName: Mood before
+  note.mood_after:
+    displayName: Mood after
+  note.emotions:
+    displayName: Emotions
+views:
+  - type: table
+    name: All entries
+    order:
+      - file.name
+      - trade_type
+      - result
+      - session
+      - profile
+      - level_taken
+      - htf_pda
+      - target
+      - be_level
+    sort:
+      - property: date
+        direction: DESC
+      - property: file.name
+        direction: DESC
+  - type: table
+    name: Trades Taken
+    filters:
+      and:
+        - 'trade_type == "Trade Taken"'
+    order:
+      - file.name
+      - result
+      - session
+      - profile
+      - level_taken
+      - target
+      - be_level
+    sort:
+      - property: file.name
+        direction: DESC
+  - type: table
+    name: Trades Missed
+    filters:
+      and:
+        - 'trade_type == "Trade Missed"'
+    order:
+      - file.name
+      - session
+      - profile
+      - level_taken
+      - target
+    sort:
+      - property: file.name
+        direction: DESC
+  - type: table
+    name: No Trade Days
+    filters:
+      and:
+        - 'trade_type == "No Trade Day"'
+    order:
+      - file.name
+      - profile
+      - level_taken
+    sort:
+      - property: file.name
+        direction: DESC
+  - type: kanban
+    name: Board
+    groupBy:
+      property: note.trade_type
+      direction: ASC
+    groupOrder:
+      - Trade Taken
+      - Trade Missed
+      - No Trade Day
+    order:
+      - file.name
+      - result
+      - profile
+  - type: table
+    name: By Session
+    groupBy:
+      property: note.session
+      direction: ASC
+    order:
+      - file.name
+      - trade_type
+      - result
+      - session
+      - profile
+      - target
+    sort:
+      - property: file.name
+        direction: DESC
+  - type: table
+    name: Mood and emotions
+    filters:
+      and:
+        - 'mood_before || mood_after || emotions'
+    order:
+      - file.name
+      - trade_type
+      - result
+      - session
+      - mood_before
+      - mood_after
+      - emotions
+    sort:
+      - property: file.name
+        direction: DESC
+    summaries:
+      mood_before: Average
+      mood_after: Average

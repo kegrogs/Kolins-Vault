@@ -1,0 +1,67 @@
+---
+type: hub
+area: trading
+tags:
+  - "home"
+---
+
+# Trading Home
+
+Trading area hub, part of the [[00 Life Hub]].
+
+NQ/MNQ session-profile model, traded through prop firms. Started Oct 23, 2026. Roughly 67% win rate; losses mostly come from forcing trades and breaking discipline.
+
+> [!tip] Goals
+> 1. First payout on the [[Prop Accounts|Alpha Futures 25k]] (funded stage since Dec 8)
+> 2. First $10k month
+>
+> 2027 plan: [[2027 Goals]] · [[Daily Routine]] · [[2026 Year in Review]]
+
+> [!warning] Current focus (week of Dec 8–11)
+> The read is right, the trades meet the rules, execution falls short. Lock entry, stop and size **before** the trigger. See [[Sizing and Commitment]].
+
+## System
+- [[Trader Profile]] · [[Decision Log]]
+- [[5 Rules]] ← the rules in one page
+- [[Trading Windows]] · [[Daily Routine]]
+- [[Session Profiles]] → [[Continuation Profile]] · [[Reversal Profile]] · [[Consolidation Profile]] · [[Seek and Destroy Profile]]
+- [[Bias and Levels]]
+- [[PDAs]]
+- [[Entry Model]]
+- [[Targets and Breakeven]]
+- [[Sizing and Commitment]]
+- [[Confluence]]
+- [[Open Questions]]
+
+## Outside models (tests, not rule changes)
+- [[HTC Model]]
+- [[TTrades vs Kolin]] · [[TTrades Concept Library|TTrades Concept Library]]
+
+## Journal
+- [[Journal]] (all entries, filterable by type)
+- [[HTF Failure Swings]] · [[Journaling Process]]
+- [[Weekly Recaps]] → latest: [[2026-12-13 Weekly Recap]]
+- Year review: [[2026 Year in Review]] → [[2027 Goals]]
+- Templates: [[Journal Entry Template]] · [[Weekly Recap Template]] · [[Daily Note Template]]
+
+## News and game plans
+- Latest: [[2026-12-17 News Brief]] · [[2026-12-16 Evening Plan]] · [[2026-12-16 News Brief]]
+- Coming up: [[2026-12-18 OPEX Brief]]
+
+## Accounts
+- [[Prop Accounts]]
+
+## Reference
+- [[Kolin's Trading System — Knowledge Base.pdf|Knowledge Base PDF (Dec 12)]]
+
+## Mood and emotions by session
+![[Journal.base#Mood and emotions]]
+
+## Notes
+- 
+
+## Open loops
+- [ ] Confirm the funded account max drawdown and payout rules
+- [ ] Write the news-day exposure rule
+
+Back to [[00 Life Hub]]
