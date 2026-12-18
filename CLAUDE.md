@@ -61,6 +61,7 @@ Add the date in front (`Dec 17:`) and tell Kolin in one line where it went.
 Every chat saves what's worth keeping before it ends, so nothing stays stuck in one chat.
 - **What:** trades and no-trade days, game plans and briefs, decisions and rule changes, ideas, open questions, life-area updates, and every chart Kolin shares.
 - **Where:** the place the tables above give. Charts go to `Attachments/Journal/` as `YYYY-MM-DD HTF/CTF/LTF.png` (` 2` for extra entries) and to the Notion journal row.
+- **Charts, both places, every time (set Dec 18):** whenever Kolin shares a chart in any chat (phone or Mac), that chat uploads it to the Notion row's HTF/CTF/LTF property as before **and** commits the same image to `Attachments/Journal/` in the same reply, then links it in the journal entry (`![[YYYY-MM-DD HTF.png]]`). Never skip the Notion upload because the vault has it, or the reverse. Charts Kolin adds straight into Notion are picked up by the nightly "Notion chart sync" scheduled task (9:12 PM ET), which copies any Notion chart the vault is missing into `Attachments/Journal/` and pushes.
 - **How the chat reaches the vault, in order:** the GitHub repo `kegrogs/Kolins-Vault` (pull first, commit and push after; Obsidian Git on the Mac syncs it), then the Mac folder if it's connected, otherwise the project doc `claude/obsidian-staging/` plus a line in `claude/obsidian-pending.md` for the next session to file.
 - **Before answering** a question about Kolin's trading or life, read this note and the relevant hub first.
 
