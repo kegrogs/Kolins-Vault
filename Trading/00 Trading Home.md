@@ -21,7 +21,7 @@ NQ/MNQ session-profile model, traded through prop firms. Started Oct 23, 2026. R
 > The read is right, the trades meet the rules, execution falls short. Lock entry, stop and size **before** the trigger. See [[Sizing and Commitment]].
 
 ## System
-- [[Trader Profile]] · [[Decision Log]]
+- [[Trader Profile]] · [[Decision Log]] · [[Vault Automation]]
 - [[5 Rules]] ← the rules in one page
 - [[Trading Windows]] · [[Daily Routine]]
 - [[Session Profiles]] → [[Continuation Profile]] · [[Reversal Profile]] · [[Consolidation Profile]] · [[Seek and Destroy Profile]]
