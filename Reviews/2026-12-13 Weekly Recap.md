@@ -59,6 +59,12 @@ tags:
 > - **Weekly-high zone** 26,380–26,530 = ~26,655–26,805. Old swing lows 25,027.5 = 25,300 and 24,976.5 = 25,247.75
 > - **ES March:** PWL 7,052.5
 
+> [!important] Update Thu Dec 17 evening (Kolin's read)
+> OHLC-week-lower plan invalidated: Thu closed 27,668 (C3 above Wed high, PWH 27,410 taken). Now anticipating bullish continuation: daily CISD up on NQ and ES (NQ closed above the series of down-close candles); bullish ES/NQ SMT (ES took the external low, NQ didn't).
+> - Longs only after PD-EQ 27,112.5 is hit inside the stacked bullish 4h gaps (27,054–27,243; next 26,885–26,902).
+> - Thu levels: PDH 27,724.25 · PDL 26,500.5 · NY PM H/L 27,712 / 27,523.5 · NY AM L 26,985 · 6 AM 27,032.75
+> - Fri Dec 18: PDH swept, reversal short failed, price ran to ~27,827 by 10:45 ([[2026-12-18]]).
+
 ## HTF read (Kolin's)
 **Week = OHLC (open, high, low, close):** take PDH first (Sun–Mon/Tue), then lower toward the PWLs.
 
