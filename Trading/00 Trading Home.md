@@ -45,7 +45,7 @@ NQ/MNQ session-profile model, traded through prop firms. Started Oct 23, 2026. R
 - Templates: [[Journal Entry Template]] · [[Weekly Recap Template]] · [[Daily Note Template]]
 
 ## News and game plans
-- Latest: [[2026-12-18 OPEX Brief]] · [[2026-12-18 News Brief]] · [[2026-12-17 News Brief]]
+- Latest: [[2026-12-18 Evening Plan]] · [[2026-12-18 OPEX Brief]] · [[2026-12-18 News Brief]]
 - Coming up: [[2026-12-18 OPEX Brief]]
 
 ## Accounts
