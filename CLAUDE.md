@@ -61,7 +61,7 @@ Add the date in front (`Dec 17:`) and tell Kolin in one line where it went.
 Every chat saves what's worth keeping before it ends, so nothing stays stuck in one chat.
 - **What:** trades and no-trade days, game plans and briefs, decisions and rule changes, ideas, open questions, life-area updates, and every chart Kolin shares.
 - **Where:** the place the tables above give. Charts go to `Attachments/Journal/` as `YYYY-MM-DD HTF/CTF/LTF.png` (` 2` for extra entries) and to the Notion journal row.
-- **How the chat reaches the vault, in order:** the GitHub repo `kegrogs/kolins-vault` (pull first, commit and push after; Obsidian Git on the Mac syncs it), then the Mac folder if it's connected, otherwise the project doc `claude/obsidian-staging/` plus a line in `claude/obsidian-pending.md` for the next session to file.
+- **How the chat reaches the vault, in order:** the GitHub repo `kegrogs/Kolins-Vault` (pull first, commit and push after; Obsidian Git on the Mac syncs it), then the Mac folder if it's connected, otherwise the project doc `claude/obsidian-staging/` plus a line in `claude/obsidian-pending.md` for the next session to file.
 - **Before answering** a question about Kolin's trading or life, read this note and the relevant hub first.
 
 ## How Claude works in this vault
