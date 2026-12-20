@@ -32,7 +32,12 @@ Retrace first: sweep Friday's low 27,370.75 into Thursday's upper half (stacked 
 After NY PM low is taken, into the 1h gap 27,896–27,953 or PD-EQ 27,762 → 3m/5m CISD + failure swing. Targets: NY PM H 28,136 → PDH 28,153 → 28,400s; weekly draw 29,244.25. Invalidation: 4h close below 27,760. BE at the 6 PM open if it sits between entry and target.
 
 ## Short (Kolin's bearish reversal, Dec 20)
-NY PM H 28,136 / PDH 28,153 swept → 15m close back below + 15m bearish CISD + 3m/5m failure swing → short to rebalance Friday's gaps (fits the weekly retrace). Targets in order: Noon 28,028.5 / NY PM L 28,019.5 (~1R only) → 1h gap 27,896–27,953 → PD-EQ 27,762 (first real 2–3R) → NY AM L 27,519 / 6 AM 27,522 → Midnight 27,423.5. AM low and 6 AM are protected while the 4h gap 27,760–28,024 holds: target them only after a 4h close below 27,760. Invalidation: above the sweep high; acceptance above 28,153 = no short.
+![[2026-12-20 CTF.png]]
+NY PM H 28,136.25 already taken at 4:00 (high 28,153.25 = PDH/PWH); 16:15 closed bearish 28,109 but no 15m CISD yet. The 3:45 wick stopped at 28,024, so PM L 28,019.5 is still resting.
+- **A, down off the open:** 15m close below 28,074.25 (3:45 open) = bearish CISD → 3m/5m retrace/failure swing → short. Stop above 28,153.25.
+- **B, resweep:** run above 28,153.25 → 15m close back below + CISD → short, stop above the new high (better R).
+- **Targets:** Midday 28,028.5 / PM L 28,019.5 (~1R, partials or BE) → 1h gap 27,896–27,953 → PD-EQ 27,762 (2–3R) → NY AM L 27,519 / 6 AM 27,522 / Midnight 27,423.5 only after a 4h close below 27,760. BE at the 6 PM open if it sits between entry and target.
+- **No short:** 15m/1h acceptance above 28,153.25.
 
 A plan to check against Kolin's live read, not an instruction to trade.
 
