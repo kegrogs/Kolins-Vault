@@ -30,6 +30,8 @@ profile: bullish continuation (Asia H taken in London, London L taken 7 AM)
 
 A plan to check against Kolin's live read, not an instruction to trade.
 
+> **Kolin's read (8:30): no trade day.** ES traded above its London high without taking its London low while NQ took its London low: correlated assets disagree while the HTF is unbalanced. Plus no news Monday and Christmas week. See [[2026-12-21]].
+
 ## News
 **Calendar:** no red or orange USD events today (impact estimated; Forex Factory unreachable).
 **Rest of week:** Wed 8:30 🔴 Core PCE (f 0.2% m/m, 3.3% y/y) · 🔴 Q3 GDP · 🟠 Durable Goods · 🟠 Jobless Claims (Wed or Thu, sources differ). Thu 1 PM early close; Fri closed.
