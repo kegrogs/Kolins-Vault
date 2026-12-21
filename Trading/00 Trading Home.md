@@ -58,10 +58,11 @@ NQ/MNQ session-profile model, traded through prop firms. Started Oct 23, 2026. R
 ![[Journal.base#Mood and emotions]]
 
 ## Notes
-- 
+- Dec 21: Last two trading weeks of the year, Christmas Fri Dec 25. Expect low volume / chop / lower probability. Kolin may switch to protecting capital after seeing Monday's NY AM.
 
 ## Open loops
 - [ ] Confirm the funded account max drawdown and payout rules
 - [ ] Write the news-day exposure rule
+- [ ] Decide holiday-week exposure (Dec 21–Jan 1) before a session, not in the moment: full / half size / no trading, and which days
 
 Back to [[00 Life Hub]]
