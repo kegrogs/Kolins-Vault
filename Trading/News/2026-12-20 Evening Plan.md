@@ -14,7 +14,7 @@ Bullish. Friday closed as a daily C3 (took Thu high 27,724, closed 28,118 near t
 Likely a dip first: NY PM low 28,019.5 / Noon 28,028.5 taken into the 1h gap 27,896–27,953 (deeper: PD-EQ 27,762 = bottom of the 4h gap). That's the long setup. PDH 28,153 is the buyside draw.
 
 ## Kolin's weekly read (Dec 20)
-![[2026-12-20 HTF.png]]
+![[2026-12-20 Weekly Plan HTF.png]]
 Retrace first: sweep Friday's low 27,370.75 into Thursday's upper half (stacked 4h bull gaps 27,054–27,243, Thu EQ 27,112.5), higher low ~27,550, then expansion through 28,153 toward 29,244.25. If the evening dip runs past 27,762 without a reaction, that's his path: don't fight it, wait for the 27,243–27,370 zone. Weekly long invalid on a daily close below 27,054.
 
 ## Levels
@@ -32,7 +32,7 @@ Retrace first: sweep Friday's low 27,370.75 into Thursday's upper half (stacked 
 After NY PM low is taken, into the 1h gap 27,896–27,953 or PD-EQ 27,762 → 3m/5m CISD + failure swing. Targets: NY PM H 28,136 → PDH 28,153 → 28,400s; weekly draw 29,244.25. Invalidation: 4h close below 27,760. BE at the 6 PM open if it sits between entry and target.
 
 ## Short (Kolin's bearish reversal, Dec 20)
-![[2026-12-20 CTF.png]]
+![[2026-12-20 Weekly Plan CTF.png]]
 NY PM H 28,136.25 already taken at 4:00 (high 28,153.25 = PDH/PWH); 16:15 closed bearish 28,109 but no 15m CISD yet. The 3:45 wick stopped at 28,024, so PM L 28,019.5 is still resting.
 - **A, down off the open:** 15m close below 28,074.25 (3:45 open) = bearish CISD → 3m/5m retrace/failure swing → short. Stop above 28,153.25.
 - **B, resweep:** run above 28,153.25 → 15m close back below + CISD → short, stop above the new high (better R).
