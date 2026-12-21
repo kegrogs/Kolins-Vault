@@ -19,4 +19,4 @@ Imported from the Notion database **HTF Failure Swing Tracking**. Goal: build ru
 **Data point (11/30 → 12/1):** the 11/30 HTF failure swing did not hold; no PDA was stopping price from retaking the high. An HTF failure swing needs a PDA for confirmation ([[2026-12-01]]).
 
 
-**Data point (12/21):** held without a PDA, but ES/NQ were in SMT (ES took its London High, NQ failed under its). Ran 2.6R to the Asia Low. Hindsight only, no-trade day.
+**Data point (12/21):** held without a PDA, but ES/NQ were in SMT (ES took its London High, NQ failed under its). Ran 2.6R to the Asia Low. Hindsight only, no-trade day. Kolin: NQ and ES also showed two different profiles; he took the bearish reversal as the valid one because price was overextended. BE at 6 PM.
