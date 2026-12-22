@@ -19,6 +19,12 @@ Why these goals: [[2026 Year in Review]] · How: [[Daily Routine]]
 | Grow capital steadily | Q2 to Q3 | Add a second funded account from payouts, not new money under pressure |
 | First $20k month (raised from $10k, Dec 21) | Stretch, Q4 2027 | ~100R a month at $200 risk, or ~40R at $500. Realistic only with larger or multiple accounts (check each firm's rules) |
 
+## Scaling plan (Dec 21)
+Start small, like now. Work the funded 25k to a payout, then add another account from the profits. Keep working each account to payout and use the payouts to add accounts and scale size. The $20k month comes from compounding this, not from new money or bigger risk per trade.
+1. Funded [[Prop Accounts|Alpha 25k]] → first payout
+2. Payouts fund the next account → work it to payout
+3. Payouts across accounts → scale (more accounts, then size) → repeat
+
 ## Process goals (scored every session)
 - **Commitment rate ≥ 90%:** valid setups in the window taken live at full calculated size. Dec 6–11 was ~33%.
 - **Zero demo moves.** A setup that meets the [[5 Rules]] never goes to demo. If the day is unclear, decide demo or half size before the session, not at the trigger.
