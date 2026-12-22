@@ -13,7 +13,7 @@ NQ/MNQ session-profile model, traded through prop firms. Started Oct 23, 2026. R
 
 > [!tip] Goals
 > 1. First payout on the [[Prop Accounts|Alpha Futures 25k]] (funded stage since Dec 8)
-> 2. First $10k month
+> 2. First $20k month
 >
 > 2027 plan: [[2027 Goals]] · [[Daily Routine]] · [[2026 Year in Review]]
 

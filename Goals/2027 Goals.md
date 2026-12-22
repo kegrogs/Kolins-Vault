@@ -17,7 +17,7 @@ Why these goals: [[2026 Year in Review]] · How: [[Daily Routine]]
 | --- | --- | --- |
 | First payout | Q1 2027, funded [[Prop Accounts\|Alpha 25k]] | Keep doing what passed the eval; confirm funded drawdown and payout rules |
 | Grow capital steadily | Q2 to Q3 | Add a second funded account from payouts, not new money under pressure |
-| First $10k month | Stretch, Q4 2027 | ~50R a month at $200 risk, or ~20R at $500. Realistic only with larger or multiple accounts (check each firm's rules) |
+| First $20k month (raised from $10k, Dec 21) | Stretch, Q4 2027 | ~100R a month at $200 risk, or ~40R at $500. Realistic only with larger or multiple accounts (check each firm's rules) |
 
 ## Process goals (scored every session)
 - **Commitment rate ≥ 90%:** valid setups in the window taken live at full calculated size. Dec 6–11 was ~33%.
@@ -41,7 +41,7 @@ Why these goals: [[2026 Year in Review]] · How: [[Daily Routine]]
 1. **Q1:** First payout. 30 trading days in a row with zero demo moves. Write the news-day exposure rule. Start paper-trading options on the weekly read. Evening session primary, NY AM A+ only.
 2. **Q2:** Commitment rate ≥ 90% held for a full quarter. Second funded account from payouts. Review the first quarter of paper options swings.
 3. **Q3:** Regular monthly payouts. Workout habit holding at 4 a week.
-4. **Q4:** Push toward the first $10k month with scaled size.
+4. **Q4:** Push toward the first $20k month with scaled size.
 
 ## Primary session for Q1 (decided Dec 16, 2026)
 The evening session is primary. NY AM is traded only for A+ setups, with the plan made in the 8 AM brief. Revisit at the end of Q1 using the daily scores. See [[Trading Windows]].

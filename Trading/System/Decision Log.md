@@ -49,6 +49,7 @@ Dated changes to the system, plus the finer definitions behind the rules. The cu
 | Dec 17 | Growth goals added to [[2027 Goals]]: get good at losing (loss review every loss), options/weekly swings on paper only, one comfort-zone challenge a week. |
 | Dec 17 | Journal entries now track mood before/after and emotions (before, at the trigger, after). Sleep, workout, energy and office/remote moved to the daily note ([[00 Life Hub]]). |
 | Dec 18 | Vault updates automatically from any chat (phone or Mac) through GitHub, Mac on or off; Obsidian Git pulls every 5 min. Charts go to Notion and the vault every time; nightly Notion chart sync at 9:12 PM. Briefs recreated with TradingView + Notion connected ([[Vault Automation]]). |
+| Dec 21 | Main outcome goal raised from a first $10k month to a first $20k month ([[2027 Goals]]). |
 
 ## Finer definitions
 **Profiles**
