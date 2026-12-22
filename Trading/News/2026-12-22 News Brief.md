@@ -5,7 +5,7 @@ date: 2026-12-22
 tags: [news, game-plan]
 high_impact_today: false
 bias: bullish HTF, bearish intraday
-profile: bullish reversal lean (Asia low then London low taken)
+profile: Asia low then London low taken; plan = short from London high
 ---
 # 2026-12-22 News Brief
 
@@ -26,8 +26,9 @@ profile: bullish reversal lean (Asia low then London low taken)
 | 1h bear gap | 27,813.5–27,820.5 |
 | Fri low · weekly-plan gaps | 27,371 · 27,054–27,309 |
 
-**Long:** 15m CISD up from 27,713–27,790 → 6 AM 27,881 → London H 27,987 (inside 4h bear gap) → Midnight 28,081. Invalid on a 15m close below 27,713.
-**Short:** Only on a rejection of 27,899–27,987 with a 15m bearish CISD. It's below PD-EQ, so B-grade. Targets 27,855 → 27,713 → 27,371 (weekly-plan zone). Invalid above 28,092.
+**Short (Kolin's pick, 9:00):** Short from London H 27,987 / 4h bear gap 27,987–28,091.5 on a 15m bearish CISD → overnight low 27,713.25 (the low that took London). Stop above 28,092 (~2.7R from 27,987). BE when 6 AM 27,881 breaks. 4h bull gap bottom 27,760 / Fri EQ 27,762 sits just above the target, so watch it there. Invalid on acceptance above 28,092. It sits in the premium of the overnight range (EQ ~27,996) but goes against the weekly bullish bias and sits below Monday's PD-EQ, so the CISD is required.
+**Long (alt):** 15m CISD up from 27,713–27,790 → 27,881 → 27,987. Invalid below 27,713.
+![[2026-12-22 Plan CTF.png]]
 **Evening (6–8 PM):** Daily close above 27,972 → longs on a dip toward 28,157. Close below 27,855 → shorts on a retrace toward Fri low 27,371.
 A plan to check against Kolin's live read, not an instruction to trade.
 
