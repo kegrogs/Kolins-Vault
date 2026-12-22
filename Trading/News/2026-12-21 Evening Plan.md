@@ -27,6 +27,8 @@ bias: bullish
 
 **Update ~6:50 PM (Kolin's chart, [[2026-12-21 CTF 4.png]]):** The first move went up instead of down. From the 6 PM open (~28,165), price took the NY PM high 28,207 and wicked to ~28,282, which tagged 6 AM / Midnight at the top of the 4h bear gap. It's now back at ~28,228. NY PM low is untaken, so there's no long by the evening sequence. The live side is the short: it needs a 15m CISD back below 28,207. Targets: 6 PM open / PD-EQ 28,157–28,165, then the NY PM low 28,083. Invalid above the wick high (~28,282–28,286).
 
+**Result:** Kolin took the short at 28,212.75 for +$366 ([[2026-12-21 2]]).
+
 A plan to check against Kolin's live read, not an instruction to trade.
 
 Back to [[00 Trading Home]] · [[Weekly Recaps]] · [[5 Rules]]
