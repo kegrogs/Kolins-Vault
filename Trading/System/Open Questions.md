@@ -29,3 +29,4 @@ tags:
 - [ ] Confirm the funded account's max drawdown to check the $200 risk cap → [[Prop Accounts]].
 - [ ] When NQ and ES show an SMT and two different profiles, is "take the profile that fits the extension (overextended → reversal)" a rule? First case: [[2026-12-21]] (hindsight, ~2.6R).
 - [ ] Does a pre-planned "done for the week" stop override an A+ setup that matches the written plan? First case: [[2026-12-22]] (passed ~3.7R short; Kolin in hindsight: should have taken it).
+- [ ] Devil's mark before the objective: when a DM (wickless candle) sits between entry and the HTF target, is the DM the realistic TP (or TP1 / tighter trail)? Two cases: [[2026-12-21 2]], [[2026-12-22]]. Also log cases where price ran through the DM to the objective.

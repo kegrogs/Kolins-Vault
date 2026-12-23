@@ -59,6 +59,7 @@ NQ/MNQ session-profile model, traded through prop firms. Started Oct 23, 2026. R
 
 ## Notes
 - Dec 21: Last two trading weeks of the year, Christmas Fri Dec 25. Expect low volume / chop / lower probability. Kolin may switch to protecting capital after seeing Monday's NY AM.
+- Dec 23: Devil's mark (wickless candle) just before the HTF objective: price fills the DM and reverses short of the objective. Seen on [[2026-12-21 2]] (5m, missed the NY PM Low by ~9 pts) and [[2026-12-22]] (30m DM 27,648.25, missed the PDL by ~4 pts). Any timeframe. Testing in [[Open Questions]].
 
 ## Open loops
 - [ ] Confirm the funded account max drawdown and payout rules
