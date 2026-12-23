@@ -28,3 +28,4 @@ tags:
 - [ ] Backup way to enter when the Alpha Trader app won't load ([[2026-12-15 2]]).
 - [ ] Confirm the funded account's max drawdown to check the $200 risk cap → [[Prop Accounts]].
 - [ ] When NQ and ES show an SMT and two different profiles, is "take the profile that fits the extension (overextended → reversal)" a rule? First case: [[2026-12-21]] (hindsight, ~2.6R).
+- [ ] Does a pre-planned "done for the week" stop override an A+ setup that matches the written plan? First case: [[2026-12-22]] (passed ~3.7R short; Kolin in hindsight: should have taken it).
