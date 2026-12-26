@@ -12,63 +12,71 @@ updated: "2026-12-26"
 Each day has one job: make the trigger decision before the session, so at the trigger there's nothing left to decide. Supports [[2027 Goals]].
 
 ## The non-negotiables (every day)
-1. Up at the first alarm (6:00 AM), feet on the floor, 10 minutes of movement.
+1. Up at the first alarm: 7:00 AM (6:00 AM on Wednesday).
 2. Trading plan written before the session, or no session.
 3. Dinner with no charts and no phone.
 4. Charts closed at 9:00 PM.
-5. Daily note scored, lights out at 10:30 PM.
+5. Daily note scored, lights out at 10:30 PM (10:00 PM on Tuesday).
 
 **Bad day version:** up at the first alarm, a 10-minute walk, score the daily note. That still counts as a day kept.
 
-## Your week (draft, Dec 26: confirm or change)
-| Day | Work | Workout | NY AM (A+ only) | Evening session | Also |
-| --- | --- | --- | --- | --- | --- |
-| Mon | Remote | 6:15 AM, lift | Yes | 7–9 PM | |
-| Tue | Office | 10-min movement | Yes | 7–9 PM | |
-| Wed | Office | 6:15 AM, run (45 min) | Yes | 7–9 PM | |
-| Thu | Office | 10-min movement | Yes | 7–9 PM | |
-| Fri | Remote | 6:15 AM, lift | Yes | Market closed | Evening with my girlfriend |
-| Sat | Off | Morning, long run, or golf | Closed | Closed | 30 min of options study, then off |
-| Sun | Off | Rest or a walk | Closed | 7–9 PM, if planned | 4:30 PM weekly recap |
+## Your week (built Dec 26 around my real hours; workout slots are a draft to confirm)
+The daily open / Asia session is primary. NY AM is A+ only.
+| Day | Work | Workout | Evening session | Sleep before it |
+| --- | --- | --- | --- | --- |
+| Mon | Remote | **Lift**, full body with legs, 5:30–6:15 PM | 7–9 PM | 8.5 h |
+| Tue | Office | Recovery | 7–9 PM | 8.5 h |
+| Wed | Office | **Easy run**, 6:15–6:45 AM | 7–9 PM | 8 h (lights out 10:00 PM Tue) |
+| Thu | Office | Recovery | 7–9 PM | 8.5 h |
+| Fri | Remote | **Lift**, upper body, 5:30–6:30 PM | Market closed | 8.5 h |
+| Sat | Off | **Longer easy run**, or golf, in the morning | Closed | No alarm |
+| Sun | Off | Full rest or a walk | 7–9 PM, if planned | No alarm |
 
-Workouts moved from after work to the morning. Work ends at 5:30, so a workout, dinner and the session can't all fit before 7 PM.
+**Why these slots:** office evenings have one hour between getting home and the charts, and that hour is dinner. Training after 9 PM would cut into sleep. So lifts go on remote days, and only one run needs an early alarm.
 
 ## Office day (Tue, Wed, Thu)
 | Time | What |
 | --- | --- |
-| 6:00 AM | Up at the first alarm. Movement, or the Wed run at 6:15 |
-| 7:00 AM | Shower, breakfast, bag packed. One thing that makes today a win |
-| 8:00 AM | Charts, 15 min: bias, levels, the A+ setup if there is one. Set alerts |
-| 9:00 AM | At work. Check my read against the 8:45 brief, then start work |
-| 9:30–10:30 AM | Only the A+ setup from the plan. No alert means no charts |
-| Lunch | Eat, then a 15-min walk. No charts |
-| 5:30 PM | Done. The trip home is the switch-off |
-| ~6:15 PM | Dinner together, no phone |
-| 6:50 PM | Evening brief: size and setups decided |
+| Wed 6:00 AM | Up, run 6:15–6:45, shower. Ready by 7:15 as usual |
+| 7:00 AM | Up, get ready, breakfast |
+| 7:50 AM | Charts, 15 min: bias, levels, alerts for an A+ setup |
+| 8:10 AM | Leave |
+| 8:45 AM | Work. Check my read against the brief |
+| 9:30–10:30 AM | Only if an alert hits the planned A+ setup |
+| Lunch | Eat, 15-min walk, no charts |
+| 6:00 PM | Home. Make dinner and eat, no phone |
+| 6:50 PM | Evening brief: setups and size decided |
 | 7:00–9:00 PM | Evening session. One loss or big miss ends it |
-| 9:00 PM | Charts closed. Journal entry and daily note, 15 min |
-| 9:15 PM | Time together, wind down |
-| 10:15 PM | Phone away, clothes out for the morning |
-| 10:30 PM | Lights out |
+| 9:00 PM | Journal and daily note, 15 min. Then time together |
+| 10:15 PM | Phone away. Lights out 10:30 (Tue 10:00) |
 
 ## Remote day (Mon, Fri)
-Same as an office day, with these changes:
 | Time | What |
 | --- | --- |
-| 6:15–7:15 AM | Lift |
-| 8:00–8:45 AM | Charts, then the brief, with no commute |
-| 10:30 AM | Charts closed until the evening. Work first |
-| 5:30 PM | Laptop shut, short walk, dinner |
-| Fri 5:30 PM on | No charts until Sunday |
+| 7:00 AM | Up, get ready, breakfast |
+| 8:00 AM | Charts, then the 8:45 brief |
+| 9:00 AM | Work. Charts closed by 10:30 |
+| 5:00–5:30 PM | Laptop shut, straight into the lift |
+| Mon 6:15 PM | Shower, then a dinner prepped on Sunday |
+| Mon 7:00–9:00 PM | Evening session, then the same wind-down as an office day |
+| Fri 6:30 PM on | Relax, evening with my girlfriend. No charts until Sunday |
+
+If Monday work runs past 5:30, cut the lift to 30 minutes. The session still starts at 7.
 
 ## Weekend
-- **Saturday:** workout or golf in the morning, 30 min of [[Options Paper Trading]], then the day is free. No charts.
-- **Sunday:** 4:30 PM weekly recap, then set up the week: workouts, plans with my girlfriend, news days, the comfort-zone challenge. Evening session only if the 5:45 PM plan has a setup.
+- **Saturday:** run or golf in the morning, 30 min of [[Options Paper Trading]], then the day is free. No charts.
+- **Sunday:** 4:30 PM weekly recap, prep Monday's dinner, set up the week. Evening session only if the 5:45 PM plan has a setup.
+
+## Recovery rules
+- Slept under 6.5 hours before Wednesday? Skip the run and do it Sunday. Never trade sleep for a workout.
+- Easy runs stay easy: I can hold a conversation.
+- A missed workout is not doubled up the next day.
+- First two weeks: 30-min lifts and 20–30 min runs. Add time only if sleep and energy scores hold.
 
 ## Starting it
-- **Dec 27 – Jan 3 (light week):** non-negotiables and workouts only. Trading stays off unless I decide before Sunday's session that I'm back.
+- **Dec 27 – Jan 3 (light week):** non-negotiables and the four workouts. Trading stays off unless I decide before Sunday's session that I'm back.
 - **From Jan 4:** the full schedule.
-- **Jan 17:** check two weeks of scores in the recap. Keep what stuck, change what didn't.
+- **Jan 17:** check sleep, energy and workouts in the recap. Keep what stuck, change what didn't.
 
 ## Reset rule after a loss or a missed move
 1. Stand up and walk away from the screen for 15 minutes.

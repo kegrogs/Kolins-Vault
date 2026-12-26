@@ -8,10 +8,10 @@ tags:
 
 # Sleep and Routine
 
-Sleep is usually 10 to 11 PM, up around 6 AM. Getting out of bed is hard ("comfortable"), and breaking that is a goal in itself.
+Sleep is usually 10 to 11 PM, up 7:00 to 7:15 AM (updated Dec 26). Getting out of bed is hard ("comfortable"), and breaking that is a goal in itself.
 
 ## Goal (2027)
-10:30 PM to 6 AM. Out of bed at the first alarm. Evening session hard stop at 9 PM. Daily rhythm: [[Daily Routine]].
+10:30 PM to 7 AM (Tue 10 PM to Wed 6 AM for the run). Out of bed at the first alarm. Evening session hard stop at 9 PM. Daily rhythm: [[Daily Routine]].
 
 ## Log
 Scored each day in the daily note ([[Daily Note Template]]).

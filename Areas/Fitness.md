@@ -14,7 +14,7 @@ Workouts (runs, lifting) make the whole day better. They have not been consisten
 4 workouts a week, plus golf or a long walk on weekends when possible. Q3 milestone: the habit holding at 4 a week.
 
 ## Current state
-- Plan: workout after work on 4 days, 10 minutes of movement at 6 AM.
+- Plan (Dec 26): 2 lifts and 2 easy runs a week, with Tue, Thu and Sun for recovery.
 - Whoop band comes back once trading is profitable.
 
 ## Log
@@ -43,6 +43,6 @@ views:
 - 
 
 ## Open loops
-- [ ] Pick the 4 fixed workout days for January (Dec 26 draft: Mon, Wed, Fri at 6:15 AM and Sat morning, to confirm. See [[Daily Routine]])
+- [ ] Pick the 4 fixed workout days for January (Dec 26 draft, to confirm: lifts Mon and Fri 5:30 PM, runs Wed 6:15 AM and Sat morning. See [[Daily Routine]])
 
 Back to [[00 Life Hub]]

@@ -35,7 +35,7 @@ Start small, like now. Work the funded 25k to a payout, then add another account
 ## Life goals
 - **Fitness:** 4 workouts a week (runs or lifting), plus golf or a long walk on weekends when possible.
 - **Mornings:** out of bed at the first alarm, movement before the charts.
-- **Sleep:** keep 10:30 PM to 6 AM. Score it 1–5 until the Whoop comes back.
+- **Sleep:** keep 10:30 PM to 7 AM (6 AM on the Wednesday run day). Score it 1–5 until the Whoop comes back.
 - **Time for myself and my relationship:** evening session ends on time; dinner stays protected.
 
 ## Growth goals (added Dec 17)

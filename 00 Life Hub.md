@@ -17,7 +17,7 @@ Everything starts here. Each area has a hub with its goal, current state, habits
 | --- | --- | --- |
 | Trading | [[00 Trading Home\|Trading Home]] | First payout Q1, commitment rate ≥ 90% |
 | Fitness | [[Fitness]] | 4 workouts a week |
-| Sleep and routine | [[Sleep and Routine]] | 10:30 PM to 6 AM, up at the first alarm |
+| Sleep and routine | [[Sleep and Routine]] | 10:30 PM to 7 AM, up at the first alarm |
 | Work | [[Work]] | Calm office days that don't bleed into trading |
 | Relationship | [[Relationship]] | Evenings and dinner protected |
 | Personal growth | [[Personal Growth]] | Get good at losing, one uncomfortable thing a week |
