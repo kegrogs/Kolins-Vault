@@ -25,9 +25,9 @@ The daily open / Asia session is primary. NY AM is A+ only.
 | Day | Work | Lift | Run | Evening session |
 | --- | --- | --- | --- | --- |
 | Mon | Remote | **Upper A**, 7:15–8:00 AM | **Easy**, 20–25 min at lunch | 7–9 PM |
-| Tue | Office | Rest day | | 7–9 PM, lights out 10:00 |
+| Tue | Office | Rest day + 15 min mobility at 9:15 PM | | 7–9 PM, lights out 10:00 |
 | Wed | Office | **Lower A**, 6:15–7:00 AM (up at 6:00) | | 7–9 PM |
-| Thu | Office | Rest day | | 7–9 PM |
+| Thu | Office | Rest day + 15 min mobility at 9:15 PM | | 7–9 PM |
 | Fri | Remote | **Upper B**, 7:15–8:00 AM | **Easy**, 20–25 min at lunch | Market closed |
 | Sat | Off | | **Long easy run**, morning (or golf) | Closed |
 | Sun | Off | **Lower B**, morning | | 7–9 PM, if planned |
@@ -49,7 +49,8 @@ The daily open / Asia session is primary. NY AM is A+ only.
 | 6:00 PM | Home. Make dinner and eat, no phone |
 | 6:50 PM | Evening brief: setups and size decided |
 | 7:00–9:00 PM | Evening session. One loss or big miss ends it |
-| 9:00 PM | Journal and daily note, 15 min. Then time together |
+| 9:00 PM | Journal and daily note, 15 min |
+| 9:15 PM | Mobility: 8–10 min, or 15 on Tue and Thu. Then time together |
 | 10:15 PM | Phone away. Lights out 10:30 (Tue 10:00) |
 
 ## Remote day (Mon, Fri)
@@ -72,7 +73,8 @@ The daily open / Asia session is primary. NY AM is A+ only.
 
 ## Recovery rules
 - Slept under 6.5 hours before Wednesday? Move that lift to Thursday at 6:15 AM, or drop it. Never trade sleep for a workout.
-- Easy runs stay easy: I can hold a conversation.
+- Easy runs stay easy: I can hold a conversation. Run/walk build-up through Feb 8: [[Workout Plan]].
+- Mobility every night, even on a bad day. 5 minutes counts.
 - No workouts between work and dinner. Dinner is done by 7 PM, about 3.5 hours before lights out.
 - Missed a morning lift? Do it at lunch in place of the run (remote days). Lifts come first.
 - A missed workout is not doubled up the next day.
@@ -80,7 +82,7 @@ The daily open / Asia session is primary. NY AM is A+ only.
 
 ## Starting it
 - **Dec 27 – Jan 3 (light week):** non-negotiables and the build-up workouts below. Trading stays off unless I decide before Sunday's session that I'm back.
-- **Dec 28 – Jan 10 (build up):** 3 lifts (Mon, Wed, Fri, 30 min) and 2 runs (Mon, Sat, 20–25 min).
+- **Dec 28 – Jan 10 (build up):** 3 lifts (Mon, Wed, Fri, 30 min) and 2 run/walks (Mon, Sat, about 25 min).
 - **From Jan 4:** the full trading schedule.
 - **From Jan 11:** the full 4 lifts and 3 runs.
 - **Jan 17 and Jan 31:** check sleep, energy and workouts in the recap. Keep what stuck, change what didn't.

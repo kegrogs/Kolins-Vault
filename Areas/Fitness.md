@@ -11,9 +11,10 @@ tags:
 Workouts (runs, lifting) make the whole day better. They have not been consistent lately.
 
 ## Goal (2027)
-4 lifts and 3 runs a week (raised Dec 26), plus golf or a long walk on weekends when possible. Q3 milestone: the habit holding at that level.
+Become a hybrid athlete: strong, able to run, and mobile. 4 lifts and 3 runs a week (raised Dec 26), mobility every day, plus golf or a long walk on weekends when possible. Q3 milestone: the habit holding at that level.
 
 ## Current state
+- No old injuries. Hasn't run in a while, so runs start as run/walk and build to 20 min nonstop by Feb 8.
 - Exercises for each lift: [[Workout Plan]]
 - Gym: at the apartment complex. Small, a few machines, a treadmill, some dumbbells.
 - Plan (Dec 26): upper Mon and Fri, lower Wed and Sun; easy runs Mon and Fri at lunch, long run Sat. Rest Tue and Thu. Build up from 3 lifts and 2 runs, full week from Jan 11.
@@ -36,9 +37,11 @@ views:
       - file.name
       - workout
       - workout_type
+      - mobility
       - energy
     summaries:
       workout: Checked
+      mobility: Checked
 ```
 
 ## Notes

@@ -33,7 +33,7 @@ Start small, like now. Work the funded 25k to a payout, then add another account
 - **Journal every session,** including no-trade days.
 
 ## Life goals
-- **Fitness:** 4 lifts and 3 runs a week (raised Dec 26 from 4 workouts), plus golf or a long walk on weekends when possible.
+- **Fitness:** 4 lifts and 3 runs a week (raised Dec 26 from 4 workouts) and daily mobility, working toward being a hybrid athlete, plus golf or a long walk on weekends when possible.
 - **Mornings:** out of bed at the first alarm, movement before the charts.
 - **Sleep:** keep 10:30 PM to 7 AM (6 AM on the Wednesday run day). Score it 1–5 until the Whoop comes back.
 - **Time for myself and my relationship:** evening session ends on time; dinner stays protected.

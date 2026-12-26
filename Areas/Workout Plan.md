@@ -8,10 +8,10 @@ tags:
 
 # Workout Plan
 
-4 lifts and 3 runs, built for the apartment gym (small: a few machines, a treadmill, dumbbells). Dumbbells do most of the work, with a swap where a machine may or may not be there. Days and times: [[Daily Routine]].
+Goal: a hybrid athlete who is strong, can run, and moves well. 4 lifts, 3 runs and daily mobility, built for the apartment gym (small: a few machines, a treadmill, dumbbells). Dumbbells do most of the work, with a swap where a machine may or may not be there. Days and times: [[Daily Routine]].
 
 ## How to run every lift
-- **Warm up 5 min:** treadmill walk, then one light set of the first two exercises.
+- **Warm up 5 min:** the moving mobility below, then one light set of the first exercise.
 - **Rest** 60–90 seconds between sets. Done in 45 minutes.
 - **Effort:** stop each set with 1–2 good reps left.
 - **Move up** when every set hits the top of the rep range. If the dumbbells run out, lower for 3 seconds or go one leg / one arm at a time.
@@ -54,11 +54,36 @@ tags:
 | Side plank | 3 x 20–30 sec each | |
 | Farmer carry | 3 x 40 sec | |
 
-## Runs
-| Run | When | How |
+## Runs (restarting from zero)
+Run/walk first, because lungs come back faster than shins and knees. Run slow enough to talk. Walk 3 min before and 2 min after, about 25 min in total.
+| Week of | Runs | Each run |
 | --- | --- | --- |
-| Easy | Mon and Fri (Fri from Jan 11) | 20–25 min, able to talk. At lunch if work allows. If the morning says lunch won't happen, 20 min on the treadmill right after the lift, 8:00–8:20 |
-| Long easy | Sat morning | Start at 25 min, add up to 5 min a week. Golf counts |
+| Dec 28 | Mon, Sat | 6 rounds: run 1 min, walk 2 |
+| Jan 4 | Mon, Sat | 5 rounds: run 2 min, walk 2 |
+| Jan 11 | Mon, Fri, Sat | Same as last week; the third run is the step up |
+| Jan 18 | Mon, Fri, Sat | 4 rounds: run 3 min, walk 2 |
+| Jan 25 | Mon, Fri, Sat | 4 rounds: run 4 min, walk 1 |
+| Feb 1 | Mon, Fri, Sat | 2 rounds: run 8 min, walk 2 |
+| Feb 8 | Mon, Fri, Sat | 20 min without stopping |
+
+- After Feb 8, Saturday becomes the long run: add up to 5 min a week. Golf can replace a Saturday.
+- Mon and Fri at lunch if work allows. Busy day: do the rounds on the treadmill right after the lift, 8:00–8:20 AM, with no extra warm-up.
+- Repeat a week if it felt hard or I'm still sore two days later. Shin, knee or foot pain means stop and walk.
+
+## Mobility (daily)
+**Before every lift or run, 5 min, moving:** leg swings, lunge with a twist, hip switches on the floor (90/90), ankle rocks, arm circles. Save long holds for the evening.
+
+**Every night, 8–10 min, 9:15 PM after the journal:**
+| Stretch | Time |
+| --- | --- |
+| Half-kneeling hip flexor | 45 sec each |
+| Figure-four glute | 45 sec each |
+| Lying hamstring | 45 sec each |
+| Calf on the wall | 45 sec each |
+| Open book, upper-back rotation | 8 each |
+| Child's pose, slow breathing | 1 min |
+
+**Tue and Thu, 15 min (the rest-day priority):** the nightly list, plus deep squat hold 3 x 30 sec, 90/90 hip switches 10 each, doorway chest stretch 45 sec each.
 
 ## Tracking
 Write the top weight for each exercise in the daily note's "Workout" line, or send it to Claude to file.

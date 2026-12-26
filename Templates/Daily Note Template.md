@@ -9,6 +9,7 @@ energy:
 mood: 
 workout: false
 workout_type: ""
+mobility: false
 trading: []
 comfort_zone: ""
 tags:
