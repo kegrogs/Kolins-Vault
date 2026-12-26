@@ -11,6 +11,8 @@ updated: "2026-12-26"
 
 Each day has one job: make the trigger decision before the session, so at the trigger there's nothing left to decide. Supports [[2027 Goals]].
 
+PDF of the full plan (Dec 26): [[Kolin Daily Plan.pdf]]
+
 ## The non-negotiables (every day)
 1. Up at the first alarm: 7:00 AM (6:00 AM on Wednesday).
 2. Trading plan written before the session, or no session.
