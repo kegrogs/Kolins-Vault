@@ -33,7 +33,7 @@ Start small, like now. Work the funded 25k to a payout, then add another account
 - **Journal every session,** including no-trade days.
 
 ## Life goals
-- **Fitness:** 4 workouts a week (runs or lifting), plus golf or a long walk on weekends when possible.
+- **Fitness:** 4 lifts and 3 runs a week (raised Dec 26 from 4 workouts), plus golf or a long walk on weekends when possible.
 - **Mornings:** out of bed at the first alarm, movement before the charts.
 - **Sleep:** keep 10:30 PM to 7 AM (6 AM on the Wednesday run day). Score it 1–5 until the Whoop comes back.
 - **Time for myself and my relationship:** evening session ends on time; dinner stays protected.
@@ -46,7 +46,7 @@ Start small, like now. Work the funded 25k to a payout, then add another account
 ## Milestones by quarter
 1. **Q1:** First payout. 30 trading days in a row with zero demo moves. Write the news-day exposure rule. Start paper-trading options on the weekly read. Evening session primary, NY AM A+ only.
 2. **Q2:** Commitment rate ≥ 90% held for a full quarter. Second funded account from payouts. Review the first quarter of paper options swings.
-3. **Q3:** Regular monthly payouts. Workout habit holding at 4 a week.
+3. **Q3:** Regular monthly payouts. Workout habit holding at 4 lifts and 3 runs a week.
 4. **Q4:** Push toward the first $20k month with scaled size.
 
 ## Primary session for Q1 (decided Dec 16, 2026)

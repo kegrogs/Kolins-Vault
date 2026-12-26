@@ -11,10 +11,10 @@ tags:
 Workouts (runs, lifting) make the whole day better. They have not been consistent lately.
 
 ## Goal (2027)
-4 workouts a week, plus golf or a long walk on weekends when possible. Q3 milestone: the habit holding at 4 a week.
+4 lifts and 3 runs a week (raised Dec 26), plus golf or a long walk on weekends when possible. Q3 milestone: the habit holding at that level.
 
 ## Current state
-- Plan (Dec 26): 2 lifts and 2 easy runs a week, with Tue, Thu and Sun for recovery.
+- Plan (Dec 26): upper Mon and Fri, lower Wed and Sun; easy runs Mon and Fri at lunch, long run Sat. Rest Tue and Thu. Build up from 3 lifts and 2 runs, full week from Jan 11.
 - Whoop band comes back once trading is profitable.
 
 ## Log
@@ -43,6 +43,7 @@ views:
 - Dec 26: No lifts between work and dinner. They push dinner too close to bed, and I want that time for recovery, not digestion.
 
 ## Open loops
-- [ ] Pick the 4 fixed workout days for January (Dec 26 draft, to confirm: lifts Mon and Fri 7:15 AM, runs Wed 6:15 AM and Sat morning. See [[Daily Routine]])
+- [ ] Confirm the workout split for January (4 lifts, 3 runs; draft in [[Daily Routine]])
+- [ ] Pick the exercises for Upper A/B and Lower A/B
 
 Back to [[00 Life Hub]]

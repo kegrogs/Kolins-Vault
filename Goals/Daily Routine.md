@@ -20,24 +20,26 @@ Each day has one job: make the trigger decision before the session, so at the tr
 
 **Bad day version:** up at the first alarm, a 10-minute walk, score the daily note. That still counts as a day kept.
 
-## Your week (built Dec 26 around my real hours; workout slots are a draft to confirm)
+## Your week (4 lifts, 3 runs; split is a draft we can move around)
 The daily open / Asia session is primary. NY AM is A+ only.
-| Day | Work | Workout | Evening session | Sleep before it |
+| Day | Work | Lift | Run | Evening session |
 | --- | --- | --- | --- | --- |
-| Mon | Remote | **Lift**, full body with legs, 7:15–8:00 AM | 7–9 PM | 8.5 h |
-| Tue | Office | Recovery | 7–9 PM | 8.5 h |
-| Wed | Office | **Easy run**, 6:15–6:45 AM | 7–9 PM | 8 h (lights out 10:00 PM Tue) |
-| Thu | Office | Recovery | 7–9 PM | 8.5 h |
-| Fri | Remote | **Lift**, upper body, 7:15–8:00 AM | Market closed | 8.5 h |
-| Sat | Off | **Longer easy run**, or golf, in the morning | Closed | No alarm |
-| Sun | Off | Full rest or a walk | 7–9 PM, if planned | No alarm |
+| Mon | Remote | **Upper A**, 7:15–8:00 AM | **Easy**, 20–25 min at lunch | 7–9 PM |
+| Tue | Office | Rest day | | 7–9 PM, lights out 10:00 |
+| Wed | Office | **Lower A**, 6:15–7:00 AM (up at 6:00) | | 7–9 PM |
+| Thu | Office | Rest day | | 7–9 PM |
+| Fri | Remote | **Upper B**, 7:15–8:00 AM | **Easy**, 20–25 min at lunch | Market closed |
+| Sat | Off | | **Long easy run**, morning (or golf) | Closed |
+| Sun | Off | **Lower B**, morning | | 7–9 PM, if planned |
 
-**Why these slots:** office evenings have one hour between getting home and the charts, and that hour is dinner. I don't want lifts between work and dinner, because they push dinner closer to bed (Dec 26). Remote mornings have no commute, so lifts fit there with the normal 7:00 alarm. Only the Wednesday run needs an early one.
+**Why this split:** each muscle group gets at least two full days between lifts, there are two full rest days, and only Wednesday needs an early alarm. Office evenings have one hour before the charts and that's dinner. No lifts between work and dinner (Dec 26).
+
+**Swap if lunch is busy:** Monday's easy run moves to Tuesday or Thursday at 6:15 AM. That costs a second early alarm and a rest day.
 
 ## Office day (Tue, Wed, Thu)
 | Time | What |
 | --- | --- |
-| Wed 6:00 AM | Up, run 6:15–6:45, shower. Ready by 7:15 as usual |
+| Wed 6:00 AM | Up, lower-body lift 6:15–7:00, then get ready as usual |
 | 7:00 AM | Up, get ready, breakfast |
 | 7:50 AM | Charts, 15 min: bias, levels, alerts for an A+ setup |
 | 8:10 AM | Leave |
@@ -58,27 +60,30 @@ The daily open / Asia session is primary. NY AM is A+ only.
 | 8:00 AM | Shower, breakfast |
 | 8:30 AM | Charts, then the 8:45 brief |
 | 9:00 AM | Work. Charts closed by 10:30 |
+| Lunch | Easy run 20–25 min, quick shower, eat after |
 | 5:00–5:30 PM | Laptop shut. Relax, then make dinner |
 | ~6:00 PM | Dinner, no phone |
 | Mon 7:00–9:00 PM | Evening session, then the same wind-down as an office day |
 | Fri evening | Relax, time with my girlfriend. No charts until Sunday |
 
 ## Weekend
-- **Saturday:** run or golf in the morning, 30 min of [[Options Paper Trading]], then the day is free. No charts.
-- **Sunday:** 4:30 PM weekly recap, set up the week. Evening session only if the 5:45 PM plan has a setup.
+- **Saturday:** long easy run or golf in the morning, 30 min of [[Options Paper Trading]], then the day is free. No charts.
+- **Sunday:** lower-body lift in the morning. 4:30 PM weekly recap, set up the week. Evening session only if the 5:45 PM plan has a setup.
 
 ## Recovery rules
-- Slept under 6.5 hours before Wednesday? Skip the run and do it Sunday. Never trade sleep for a workout.
+- Slept under 6.5 hours before Wednesday? Move that lift to Thursday at 6:15 AM, or drop it. Never trade sleep for a workout.
 - Easy runs stay easy: I can hold a conversation.
 - No workouts between work and dinner. Dinner is done by 7 PM, about 3.5 hours before lights out.
-- Missed a morning lift? Use the lunch break that day, or skip it.
+- Missed a morning lift? Do it at lunch in place of the run. Lifts come first.
 - A missed workout is not doubled up the next day.
-- First two weeks: 30-min lifts and 20–30 min runs. Add time only if sleep and energy scores hold.
+- If sleep or energy averages under 3 for a week, drop Friday's run first, then Monday's.
 
 ## Starting it
-- **Dec 27 – Jan 3 (light week):** non-negotiables and the four workouts. Trading stays off unless I decide before Sunday's session that I'm back.
-- **From Jan 4:** the full schedule.
-- **Jan 17:** check sleep, energy and workouts in the recap. Keep what stuck, change what didn't.
+- **Dec 27 – Jan 3 (light week):** non-negotiables and the build-up workouts below. Trading stays off unless I decide before Sunday's session that I'm back.
+- **Dec 28 – Jan 10 (build up):** 3 lifts (Mon, Wed, Fri, 30 min) and 2 runs (Mon, Sat, 20–25 min).
+- **From Jan 4:** the full trading schedule.
+- **From Jan 11:** the full 4 lifts and 3 runs.
+- **Jan 17 and Jan 31:** check sleep, energy and workouts in the recap. Keep what stuck, change what didn't.
 
 ## Reset rule after a loss or a missed move
 1. Stand up and walk away from the screen for 15 minutes.
