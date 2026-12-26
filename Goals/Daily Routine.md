@@ -34,7 +34,7 @@ The daily open / Asia session is primary. NY AM is A+ only.
 
 **Why this split:** each muscle group gets at least two full days between lifts, there are two full rest days, and only Wednesday needs an early alarm. Office evenings have one hour before the charts and that's dinner. No lifts between work and dinner (Dec 26).
 
-**Swap if lunch is busy:** Monday's easy run moves to Tuesday or Thursday at 6:15 AM. That costs a second early alarm and a rest day.
+**If lunch is busy:** run 20 min on the gym treadmill right after the lift, 8:00–8:20 AM, then shower and open charts at 8:45. No extra alarm. Exercises: [[Workout Plan]].
 
 ## Office day (Tue, Wed, Thu)
 | Time | What |
@@ -60,7 +60,7 @@ The daily open / Asia session is primary. NY AM is A+ only.
 | 8:00 AM | Shower, breakfast |
 | 8:30 AM | Charts, then the 8:45 brief |
 | 9:00 AM | Work. Charts closed by 10:30 |
-| Lunch | Easy run 20–25 min, quick shower, eat after |
+| Lunch | Easy run 20–25 min if work allows, quick shower, eat after. Busy day: treadmill 8:00–8:20 AM instead |
 | 5:00–5:30 PM | Laptop shut. Relax, then make dinner |
 | ~6:00 PM | Dinner, no phone |
 | Mon 7:00–9:00 PM | Evening session, then the same wind-down as an office day |
@@ -74,7 +74,7 @@ The daily open / Asia session is primary. NY AM is A+ only.
 - Slept under 6.5 hours before Wednesday? Move that lift to Thursday at 6:15 AM, or drop it. Never trade sleep for a workout.
 - Easy runs stay easy: I can hold a conversation.
 - No workouts between work and dinner. Dinner is done by 7 PM, about 3.5 hours before lights out.
-- Missed a morning lift? Do it at lunch in place of the run. Lifts come first.
+- Missed a morning lift? Do it at lunch in place of the run (remote days). Lifts come first.
 - A missed workout is not doubled up the next day.
 - If sleep or energy averages under 3 for a week, drop Friday's run first, then Monday's.
 

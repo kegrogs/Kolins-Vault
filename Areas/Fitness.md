@@ -14,6 +14,8 @@ Workouts (runs, lifting) make the whole day better. They have not been consisten
 4 lifts and 3 runs a week (raised Dec 26), plus golf or a long walk on weekends when possible. Q3 milestone: the habit holding at that level.
 
 ## Current state
+- Exercises for each lift: [[Workout Plan]]
+- Gym: at the apartment complex. Small, a few machines, a treadmill, some dumbbells.
 - Plan (Dec 26): upper Mon and Fri, lower Wed and Sun; easy runs Mon and Fri at lunch, long run Sat. Rest Tue and Thu. Build up from 3 lifts and 2 runs, full week from Jan 11.
 - Whoop band comes back once trading is profitable.
 
@@ -44,6 +46,7 @@ views:
 
 ## Open loops
 - [ ] Confirm the workout split for January (4 lifts, 3 runs; draft in [[Daily Routine]])
-- [ ] Pick the exercises for Upper A/B and Lower A/B
+- [x] Pick the exercises for Upper A/B and Lower A/B → [[Workout Plan]] (Dec 26)
+- [ ] List the machines and the heaviest dumbbells in the apartment gym, then finalize the swaps
 
 Back to [[00 Life Hub]]
