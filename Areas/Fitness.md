@@ -43,6 +43,6 @@ views:
 - 
 
 ## Open loops
-- [ ] Pick the 4 fixed workout days for January
+- [ ] Pick the 4 fixed workout days for January (Dec 26 draft: Mon, Wed, Fri at 6:15 AM and Sat morning, to confirm. See [[Daily Routine]])
 
 Back to [[00 Life Hub]]
