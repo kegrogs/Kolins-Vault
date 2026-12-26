@@ -40,9 +40,9 @@ views:
 ```
 
 ## Notes
-- 
+- Dec 26: No lifts between work and dinner. They push dinner too close to bed, and I want that time for recovery, not digestion.
 
 ## Open loops
-- [ ] Pick the 4 fixed workout days for January (Dec 26 draft, to confirm: lifts Mon and Fri 5:30 PM, runs Wed 6:15 AM and Sat morning. See [[Daily Routine]])
+- [ ] Pick the 4 fixed workout days for January (Dec 26 draft, to confirm: lifts Mon and Fri 7:15 AM, runs Wed 6:15 AM and Sat morning. See [[Daily Routine]])
 
 Back to [[00 Life Hub]]

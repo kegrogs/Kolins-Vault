@@ -24,15 +24,15 @@ Each day has one job: make the trigger decision before the session, so at the tr
 The daily open / Asia session is primary. NY AM is A+ only.
 | Day | Work | Workout | Evening session | Sleep before it |
 | --- | --- | --- | --- | --- |
-| Mon | Remote | **Lift**, full body with legs, 5:30–6:15 PM | 7–9 PM | 8.5 h |
+| Mon | Remote | **Lift**, full body with legs, 7:15–8:00 AM | 7–9 PM | 8.5 h |
 | Tue | Office | Recovery | 7–9 PM | 8.5 h |
 | Wed | Office | **Easy run**, 6:15–6:45 AM | 7–9 PM | 8 h (lights out 10:00 PM Tue) |
 | Thu | Office | Recovery | 7–9 PM | 8.5 h |
-| Fri | Remote | **Lift**, upper body, 5:30–6:30 PM | Market closed | 8.5 h |
+| Fri | Remote | **Lift**, upper body, 7:15–8:00 AM | Market closed | 8.5 h |
 | Sat | Off | **Longer easy run**, or golf, in the morning | Closed | No alarm |
 | Sun | Off | Full rest or a walk | 7–9 PM, if planned | No alarm |
 
-**Why these slots:** office evenings have one hour between getting home and the charts, and that hour is dinner. Training after 9 PM would cut into sleep. So lifts go on remote days, and only one run needs an early alarm.
+**Why these slots:** office evenings have one hour between getting home and the charts, and that hour is dinner. I don't want lifts between work and dinner, because they push dinner closer to bed (Dec 26). Remote mornings have no commute, so lifts fit there with the normal 7:00 alarm. Only the Wednesday run needs an early one.
 
 ## Office day (Tue, Wed, Thu)
 | Time | What |
@@ -53,23 +53,25 @@ The daily open / Asia session is primary. NY AM is A+ only.
 ## Remote day (Mon, Fri)
 | Time | What |
 | --- | --- |
-| 7:00 AM | Up, get ready, breakfast |
-| 8:00 AM | Charts, then the 8:45 brief |
+| 7:00 AM | Up, water, small snack if needed |
+| 7:15–8:00 AM | Lift |
+| 8:00 AM | Shower, breakfast |
+| 8:30 AM | Charts, then the 8:45 brief |
 | 9:00 AM | Work. Charts closed by 10:30 |
-| 5:00–5:30 PM | Laptop shut, straight into the lift |
-| Mon 6:15 PM | Shower, then a dinner prepped on Sunday |
+| 5:00–5:30 PM | Laptop shut. Relax, then make dinner |
+| ~6:00 PM | Dinner, no phone |
 | Mon 7:00–9:00 PM | Evening session, then the same wind-down as an office day |
-| Fri 6:30 PM on | Relax, evening with my girlfriend. No charts until Sunday |
-
-If Monday work runs past 5:30, cut the lift to 30 minutes. The session still starts at 7.
+| Fri evening | Relax, time with my girlfriend. No charts until Sunday |
 
 ## Weekend
 - **Saturday:** run or golf in the morning, 30 min of [[Options Paper Trading]], then the day is free. No charts.
-- **Sunday:** 4:30 PM weekly recap, prep Monday's dinner, set up the week. Evening session only if the 5:45 PM plan has a setup.
+- **Sunday:** 4:30 PM weekly recap, set up the week. Evening session only if the 5:45 PM plan has a setup.
 
 ## Recovery rules
 - Slept under 6.5 hours before Wednesday? Skip the run and do it Sunday. Never trade sleep for a workout.
 - Easy runs stay easy: I can hold a conversation.
+- No workouts between work and dinner. Dinner is done by 7 PM, about 3.5 hours before lights out.
+- Missed a morning lift? Use the lunch break that day, or skip it.
 - A missed workout is not doubled up the next day.
 - First two weeks: 30-min lifts and 20–30 min runs. Add time only if sleep and energy scores hold.
 
